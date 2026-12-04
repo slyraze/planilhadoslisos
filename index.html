@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Planilha dos Lisos</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<header>
+  <div class="brand"><svg width="46" height="46" viewBox="0 0 56 56" role="img" aria-label="Logo Planilha dos Lisos: moeda com PL"><circle cx="28" cy="28" r="25" stroke-width="3" style="fill:var(--acc);stroke:var(--ink)"/><circle cx="28" cy="28" r="20" fill="none" stroke-width="1.6" stroke-dasharray="1.5 3.2" stroke-linecap="round" style="stroke:var(--accink);opacity:.7"/><path d="M13 14h10a7.5 7.5 0 0 1 0 15h-4v13h-6zM33 14h6v22h8v6H33z" transform="translate(2 2)" style="fill:var(--ink);opacity:.4"/><path d="M13 14h10a7.5 7.5 0 0 1 0 15h-4v13h-6zM33 14h6v22h8v6H33z" style="fill:var(--accink)"/><circle cx="22.5" cy="21.5" r="3" style="fill:var(--sun);stroke:var(--ink)" stroke-width="1.4"/></svg><span class="bn" role="img" aria-label="Planilha dos Lisos"><b aria-hidden="true"><svg class="gl" viewBox="11 12 23 33"><path d="M13 14h10a7.5 7.5 0 0 1 0 15h-4v13h-6z" transform="translate(1.8 1.8)" style="fill:var(--acc);opacity:.6"/><path d="M13 14h10a7.5 7.5 0 0 1 0 15h-4v13h-6z" style="fill:currentColor"/><circle cx="22.5" cy="21.5" r="3" style="fill:var(--sun);stroke:var(--bg)" stroke-width="1.4"/></svg>lanilha</b><em aria-hidden="true">dos <svg class="gl" viewBox="31 12 19 33"><path d="M33 14h6v22h8v6H33z" transform="translate(1.8 1.8)" style="fill:var(--acc);opacity:.6"/><path d="M33 14h6v22h8v6H33z" style="fill:currentColor"/></svg>isos</em></span></div>
+  <nav><a href="#sobre" data-v="sobre">O que é</a><a href="#calculadora" data-v="calculadora">Calculadora</a><a href="#dicas" data-v="dicas">Dicas</a></nav>
+</header>
+
+<main>
+<section class="view on" id="v-sobre">
+  <div class="wrap hero" id="hero">
+    <div>
+      <h1 id="t"></h1>
+      <p>A Planilha dos Lisos ajuda quem quer ter um dinheirinho no fim do mês: você anota o que entra e o que sai, define uma meta e descobre quanto guardar.</p>
+    </div>
+    <div class="mock" aria-hidden="true">
+      <div class="mrow">Entra<div class="bar"><b style="--w:100%"></b></div></div>
+      <div class="mrow">Sai<div class="bar o"><b style="--w:72%"></b></div></div>
+      <div class="mrow">Sobra<div class="bar s"><b style="--w:28%"></b></div></div>
+    </div>
+  </div>
+
+  <div class="mq" aria-hidden="true"><div>ANOTE ✦ ECONOMIZE ✦ ALCANCE SUA META ✦ ANOTE ✦ ECONOMIZE ✦ ALCANCE SUA META ✦ ANOTE ✦ ECONOMIZE ✦ ALCANCE SUA META ✦ ANOTE ✦ ECONOMIZE ✦ ALCANCE SUA META ✦ </div></div>
+  <div class="pin p1" id="s-prob"><div class="stk"><div class="wrap lines">
+    <h2>Entrou o salário.</h2><h2>O mês passou.</h2><h2>E o dinheiro foi para onde?</h2><h2 class="acc">Organizar é a resposta.</h2>
+  </div></div></div>
+
+  <div class="pin p2" id="s-peak"><div class="stk"><div class="wrap peak">
+    <div>
+      <h2>Guardar um pouco por mês muda o jogo.</h2>
+      <div class="big" id="num">R$ 0</div>
+      <div class="mes" id="mes">Mês 0 de 12</div>
+      <div class="dots" id="dots"></div>
+      <div class="note">Exemplo ilustrativo: R$ 100 guardados por mês, sem rendimento.</div>
+    </div>
+    <div class="tank" aria-hidden="true"><b id="fill"></b><span id="lbl">META</span></div>
+  </div></div></div>
+
+  <div class="wrap" id="s-tips" style="padding-top:40px;padding-bottom:30px"><h2 style="font-size:clamp(26px,4vw,42px);font-weight:800;margin-bottom:22px">O que o site faz.</h2>
+    <div class="rail" id="rail" style="flex-wrap:wrap">
+      <article class="card"><em>01</em><h3>Anote o que entra e sai</h3><p>Na aba Calculadora você preenche como uma planilha: salário, contas e gastos do dia a dia.</p></article>
+      <article class="card"><em>02</em><h3>Defina sua meta</h3><p>Diga quanto você quer juntar e em quantos meses.</p></article>
+      <article class="card"><em>03</em><h3>Veja quanto guardar</h3><p>O site calcula o valor por mês e mostra se ele cabe na sua sobra.</p></article>
+    </div></div>
+
+  <div class="wrap end">
+    <div>
+      <h2>Você consegue bater sua meta.</h2>
+      <p>Comece anotando o que entra e o que sai.</p>
+      <a class="btn" href="#calculadora">Abrir a calculadora</a>
+    </div>
+  </div>
+</section>
+
+<section class="view" id="v-dicas">
+  <div class="wrap dicas">
+    <h1>Dicas para manusear o dinheiro</h1>
+    <p class="sub">Hábitos simples que ajudam a fazer sobrar um dinheirinho no fim do mês.</p>
+    <div class="tg">
+      <article class="tip" style="--i:0"><b>1</b><h3>Anote tudo</h3><p>O que não é anotado some. Registre cada entrada e cada saída, até as pequenas.</p></article>
+      <article class="tip" style="--i:1"><b>2</b><h3>Pague-se primeiro</h3><p>Assim que o dinheiro entrar, separe o valor da meta antes de começar a gastar.</p></article>
+      <article class="tip" style="--i:2"><b>3</b><h3>Regra 50/30/20</h3><p>Uma referência: 50% para necessidades, 30% para desejos e 20% para metas. Ajuste à sua realidade.</p></article>
+      <article class="tip" style="--i:3"><b>4</b><h3>Cuidado com o parcelado</h3><p>Parcelas pequenas se somam e comprometem os meses seguintes.</p></article>
+      <article class="tip" style="--i:4"><b>5</b><h3>Separe desejo de necessidade</h3><p>Antes de comprar, pergunte: eu preciso disso ou só quero? Esperar um dia ajuda a decidir.</p></article>
+      <article class="tip" style="--i:5"><b>6</b><h3>Reserva de emergência</h3><p>Um colchão para imprevistos evita dívida quando algo inesperado acontece.</p></article>
+    </div>
+    <div style="margin-top:34px;text-align:center"><a class="btn" href="#calculadora">Abrir a calculadora</a></div>
+  </div>
+</section>
+
+<section class="view" id="v-calculadora">
+  <div class="wrap calc">
+    <h1>Calculadora</h1>
+    <p class="sub">Preencha como uma planilha: o que entra e o que sai no mês. O resultado aparece na hora.</p>
+    <div class="sheet">
+      <div class="sc"><table>
+        <thead><tr><th>Descrição</th><th style="width:130px">Tipo</th><th style="width:150px">Valor (R$)</th><th style="width:48px"></th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table></div>
+      <button class="add" id="add" type="button">+ Adicionar linha</button>
+    </div>
+    <div class="sum">
+      <div id="cE"><small>Entradas</small><strong id="ent">R$ 0,00</strong><span class="ar up" aria-hidden="true">↑</span></div>
+      <div id="cS"><small>Saídas</small><strong id="sai">R$ 0,00</strong><span class="ar dn" aria-hidden="true">↓</span></div>
+      <div><small>Sobra</small><strong id="sob">R$ 0,00</strong></div>
+    </div>
+    <div class="bar o" style="height:12px"><b id="ob" style="width:0;transition:width .4s"></b></div>
+    <div class="note" style="margin-top:6px">Parte da renda que vai embora em saídas</div>
+    <div class="meta">
+      <h2>Minha meta</h2>
+      <div class="mf">
+        <label>Quanto quero juntar (R$)<input id="g" type="number" inputmode="decimal" min="0" step="0.01" placeholder="Ex.: 1200"></label>
+        <label>Em quantos meses<input id="m" type="number" inputmode="numeric" min="1" step="1" placeholder="Ex.: 12"></label>
+      </div>
+      <div id="res">Informe a meta e o prazo para ver quanto guardar por mês.</div>
+      <div id="res2"></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div>Feito por João Filipe Silva de Assunção, Gustavo da Silva Mascarenhas e Victor Gabriel Silva Santos</div>
+  <div style="margin-top:10px"><button class="fl" type="button" data-m="termos">Termos de uso</button>·<button class="fl" type="button" data-m="priv">Política de privacidade</button></div>
+  <div style="margin-top:10px;font-size:13px">© 2026 Planilha dos Lisos. Projeto educacional.</div>
+</footer>
+<div class="md" id="md" hidden><div class="mb" role="dialog" aria-modal="true" aria-labelledby="mt"><h2 id="mt"></h2><p id="mp"></p><button class="mclose" id="mx" type="button">Fechar</button></div></div>
+
+<script src="script.js"></script>
+</body>
+</html>
